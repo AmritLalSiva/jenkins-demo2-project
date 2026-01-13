@@ -16,12 +16,6 @@ pipeline {
 
     stage('Test') {
       steps {
-        echo 'Our application starts to prepare for test'
-      }
-    }
-
-    stage('Test') {
-      steps {
         echo 'Our application is going through the test'
       }
     }
