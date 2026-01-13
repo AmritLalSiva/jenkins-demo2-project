@@ -7,7 +7,7 @@ pipeline {
         echo 'Our application starts to build'
       }
     }
-
+    
     stage('Prepare') {
       steps {
         echo 'Our application starts to prepare for test'
